@@ -1,0 +1,65 @@
+Downloading https://services.gradle.org/distributions/gradle-8.14-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%..............100%
+
+Welcome to Gradle 8.14!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build
+
+> Configure project :
+Fabric Loom: 1.11.8
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Using of the official minecraft mappings is at your own risk!
+Please make sure to read and understand the following license:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# (c) 2020 Microsoft Corporation. These mappings are provided "as-is" and you bear the risk of using them. You may copy and use the mappings for development purposes, but you may not redistribute the mappings complete and unmodified. Microsoft makes no warranties, express or implied, with respect to the mappings provided here.  Use and modification of this document or the source code (in any form) of Minecraft: Java Edition is governed by the Minecraft End User License Agreement available at https://account.mojang.com/documents/minecraft_eula.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Cannot remap lambda$updateBlockEntityTicker$6 because it does not exists in any of the targets [net/minecraft/class_2818]
+Cannot remap lambda$updateBlockEntityTicker$6 because it does not exists in any of the targets [net/minecraft/class_2818]
+Cannot remap lambda$getTickets$7 because it does not exists in any of the targets [net/minecraft/class_3204]
+Cannot remap getHeldItem because it does not exists in any of the targets [net/minecraft/class_3727]
+Cannot remap lambda$create$5 because it does not exists in any of the targets [net/minecraft/class_4246]
+Cannot remap lambda$create$8 because it does not exists in any of the targets [net/minecraft/class_4246]
+Cannot remap lambda$init$2 because it does not exists in any of the targets [net/minecraft/class_429]
+Cannot remap getRenderLayers because it does not exists in any of the targets [net/minecraft/class_4696]
+Cannot remap iterateVisibleBlockEntities because it does not exists in any of the targets [net/minecraft/class_761]
+
+> Configure project :
+:remapping sources
+
+> Task :compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :compileTestJava NO-SOURCE
+> Task :makeExcludedRocksDB
+
+> Task :processIncludeJars
+(1.10) is not valid semver for dependency org.tukaani:xz:1.10
+
+> Task :remapSourcesJar SKIPPED
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :validateAccessWidener
+> Task :check
+> Task :remapJar
+> Task :assemble
+> Task :build
+
+[Incubating] Problems report is available at: file:///app/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 3m 45s
+7 actionable tasks: 7 executed
